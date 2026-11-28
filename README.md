@@ -1,4 +1,3 @@
-# luchochs.github.io
+# [luchochs.github.io](luchochs.github.io)
 
-Notas públicas.
-
+Notas  y citas públicas.
