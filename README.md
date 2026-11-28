@@ -1,3 +1,3 @@
-# [luchochs.github.io](luchochs.github.io)
+[Ver blog](https://luchochs.github.io)
 
 Notas  y citas públicas.
